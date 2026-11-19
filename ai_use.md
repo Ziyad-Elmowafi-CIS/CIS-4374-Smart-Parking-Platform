@@ -302,3 +302,45 @@ I kept Google Glass as the subject because it was not one of the failed technolo
 I used the AI-generated research and analysis to organize the post-mortem around the major reasons the consumer version struggled, including privacy concerns, high pricing, technical limitations, unclear consumer value, and unrealistic expectations.
 
 I reviewed the report's structure and references and kept the sections focused on explaining the failure and identifying lessons that could be applied to future technology projects. I also kept the post-mortem as a separate document from ParkPilot to follow the professor's submission requirements.
+
+
+## Homework 9
+
+### Tool Used
+ChatGPT — paid subscription
+
+### What AI Was Used For
+I used ChatGPT to help me understand the Class 11 material about AI in Project Management, including AI-assisted planning, scheduling, reporting, risk detection, governance, and the importance of human oversight.
+
+For Homework 9, my professor instructed us to review everything we had completed throughout the semester and make sure the project was organized, consistent, and made sense. I used ChatGPT to help review my entire ParkPilot Smart Parking Platform document, identify inconsistencies between previous assignments, check calculations, improve clarity, and make necessary revisions while preserving the original project scope and formatting.
+
+### Prompts Used
+
+1. "homework 9 yalla yk the drill. go through the class 11 powerpoint and help me understand what we're learning this week."
+
+2. "For this week's homework, my professor said to go through everything we've done throughout the semester and make sure it's good, nice, neat, and actually makes sense. Review the entire ParkPilot project and update anything that needs fixing."
+
+3. "Go through all the previous homework sections and make sure everything connects. Check the requirements, use cases, WBS, schedule, Jira backlog, budget, risk register, communication plan, resource plan, stakeholder analysis, team charter, project charter, and closure report."
+
+4. "Make sure the project is consistent from beginning to end. I don't want one section saying something different from another section. Fix anything that doesn't make sense without changing the original project idea."
+
+5. "Check all the budget calculations and make sure the labor costs, non-labor expenses, contingency, and final estimated budget are correct. Also make sure the cash flow matches our 10-week project schedule."
+
+6. "Review the risk register and team responsibilities. Make sure the risk owners actually match the roles we defined in our resource plan and RACI matrix."
+
+7. "Make sure the Jira backlog and Sprint 1 information are accurate and that the closure report doesn't claim we developed or deployed software when ParkPilot was only a semester planning project."
+
+8. "Keep the exact same document style from before. The first page should only be the title page, Section 1 should start on page 2, and all headings and subheadings should be black. Don't redesign the document or remove any previous homework."
+
+9. "Do a final audit of the entire document, make the necessary corrections, and give me an updated Homework 9 version that is organized, consistent, and ready to submit."
+
+### What I Kept vs. What I Changed
+I kept the original ParkPilot Smart Parking Platform concept, functional and nonfunctional requirements, use cases, WBS, 10-week schedule, Jira backlog, team structure, and overall project scope.
+
+I used AI to help identify and correct inconsistencies throughout the document. I verified that the estimated project budget totaled $90,200 and clarified how the three-month cash flow related to the 10-week project schedule.
+
+I also updated the risk register so the assigned risk owners matched the actual project team roles. I clarified that the company's unlimited theoretical resources were an assumption for the semester project, while the estimated budget represented the planned cost of implementing ParkPilot.
+
+Additionally, I clarified the distinction between completing the semester project-management plan and completing actual software development. This ensured that the closure report and Sprint 1 information did not incorrectly suggest that ParkPilot had already been fully developed or deployed.
+
+Finally, I reviewed the document's formatting and organization, preserving the original title page, black headings and subheadings, tables, and previous homework sections. The goal was to make the entire semester project more consistent, readable, and professionally organized without unnecessarily changing the original work.
