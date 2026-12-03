@@ -344,3 +344,53 @@ I also updated the risk register so the assigned risk owners matched the actual 
 Additionally, I clarified the distinction between completing the semester project-management plan and completing actual software development. This ensured that the closure report and Sprint 1 information did not incorrectly suggest that ParkPilot had already been fully developed or deployed.
 
 Finally, I reviewed the document's formatting and organization, preserving the original title page, black headings and subheadings, tables, and previous homework sections. The goal was to make the entire semester project more consistent, readable, and professionally organized without unnecessarily changing the original work.
+
+
+
+## Final Project Submission
+
+### Tool Used
+ChatGPT — paid subscription
+
+### What AI Was Used For
+I used ChatGPT to help review, expand, and finalize my ParkPilot semester project. Instead of only reviewing each individual homework assignment, I used AI to help make sure the entire project was complete, consistent, realistic, and aligned across all sections.
+
+I also used AI to help expand the Jira backlog from 45 to 56 work items, organize all five sprints, strengthen the project budget, improve requirements traceability, expand the quality management plan, update the closure report, and correct formatting inconsistencies throughout the final document.
+
+### Prompts Used
+
+The following prompts summarize the requests I made during the final project review.
+
+1. "Go through everything we did throughout the semester and make sure every section is complete, consistent, and makes sense. Update anything that needs to be updated."
+
+2. "Review the entire ParkPilot project, not just each individual homework. Identify anything that is missing or needs to be expanded before the final submission."
+
+3. "Help me organize all the Jira work items into five sprints based on our 10-week development schedule and tell me what additional tasks I need to create."
+
+4. "Make sure the Jira backlog includes architecture, infrastructure, development, integration testing, security testing, performance testing, and release preparation."
+
+5. "Review the entire project budget and make sure the labor hours, hourly rates, technology expenses, contingency, and cash flow all make sense."
+
+6. "Strengthen the budget justification, allocate labor hours and costs across the five sprints, and include estimated post-implementation operating costs."
+
+7. "Strengthen every section of the final project and make sure the requirements, use cases, user stories, WBS, Jira backlog, schedule, budget, risks, and project charters are consistent with each other."
+
+8. "Update the final closure report to reflect everything completed throughout the semester without claiming that the actual software was developed or deployed."
+
+9. "Fix the formatting throughout the entire document. Make sure the fonts, headings, subheadings, tables, bullet points, spacing, captions, and table of contents are consistent."
+
+10. "Make sure the final project document follows the professor's submission requirements, including the title page, header, footer, page numbers, date, table of contents, captions, and references."
+
+### What I Kept vs. What I Changed
+
+I kept the original ParkPilot project concept, scope, seven-person project team, 10-week development schedule, and $90,200 estimated development budget.
+
+I expanded the Jira backlog from 45 to 56 work items and manually organized the work items into five sprints in Jira. I also updated the sprint dates, goals, and work item statuses and captured new screenshots of the backlog, board, and timeline.
+
+I kept the original budget baseline but expanded the financial planning to include sprint-level labor allocations, budget justification, cost monitoring, contingency management, and estimated ongoing operating expenses.
+
+I also used AI-generated improvements to expand the requirements, use cases, user stories, risk register, quality management plan, resource planning, and project governance sections.
+
+After reviewing the updated document, I identified formatting inconsistencies and requested corrections to maintain a consistent and professional appearance throughout the report.
+
+The final project represents a complete project management plan for ParkPilot. The costs, development activities, testing procedures, and operational targets are planning estimates and proposed activities rather than actual implementation results.
